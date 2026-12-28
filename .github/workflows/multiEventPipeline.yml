@@ -1,0 +1,13 @@
+name: "Multi Event Pipeline"
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  on_push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Running on main push"
+        run: echo "Running on main push"

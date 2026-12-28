@@ -24,3 +24,10 @@ jobs:
     steps:
       - name: "Running on main push"
         run: echo "Running on main push"
+
+  on_workflow_dispatch:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Running on main push"
+        run: echo "Running on main push"

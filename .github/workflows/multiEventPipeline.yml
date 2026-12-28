@@ -4,10 +4,19 @@ on:
   push:
     branches:
       - main
+      - test
+  pull_request:
+    branches: -main
 
 jobs:
   on_push:
     runs-on: ubuntu-latest
+    steps:
+      - name: "Running on main push"
+        run: echo "Running on main push"
+
+  on_pull_request:
+    runs-on: ubuntu-lastest
     steps:
       - name: "Running on main push"
         run: echo "Running on main push"

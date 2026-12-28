@@ -10,12 +10,14 @@ on:
 
 jobs:
   on_push:
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - name: "Running on main push"
         run: echo "Running on main push"
 
   on_pull_request:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-lastest
     steps:
       - name: "Running on main push"

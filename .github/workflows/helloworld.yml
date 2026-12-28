@@ -4,7 +4,7 @@ name: "Hello world Workflow"
 on:
   push:
     branches:
-      - master
+      - main
       - production
 
 jobs:
